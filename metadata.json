@@ -1,0 +1,6 @@
+{
+  "name": "Sana AI Assistant",
+  "description": "Multilingual voice-to-voice AI assistant with wake word, Android device controls, phone and contact calling, app launching, and conversational memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
